@@ -15,3 +15,7 @@ ots verify proofs/2026-11-13.txt.ots
 ```
 
 The call id is printed on every trade page together with its hash; the hash must appear in the day file.
+
+A day file holds every call the service fixed that day, including the few that never reached readers (beta runs, test
+calls, a channel send that failed). Those are not part of the public record; [not-published.md](not-published.md) lists
+each of them with the reason.
